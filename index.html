@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart AI App</title>
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+
+<!-- Service Worker -->
+<script>
+if("serviceWorker" in navigator){
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+</head>
+<body>
+
+<!-- زر Dark Mode -->
+<button onclick="toggleDark()" class="dark-btn">🌙</button>
+
+<!-- الشات -->
+<div id="chat"></div>
+
+<!-- شريط الادخال -->
+<div id="bar">
+<input id="userInput" placeholder="اكتب سؤالك هنا...">
+<button id="sendBtn">إرسال</button>
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+<script>
+function toggleDark(){
+  document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>

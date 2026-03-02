@@ -1,0 +1,15 @@
+body{margin:0;font-family:Arial;background:#f2f2f2;color:#000;transition:0.3s}
+#chat{height:75vh;overflow:auto;padding:10px;background:#fff;border:1px solid #ccc;border-radius:10px;margin:10px;}
+.message{margin:5px;padding:8px;border-radius:5px}
+.user{background:#d1e7dd;text-align:right}
+.bot{background:#f8d7da;text-align:left}
+#bar{display:flex;padding:10px;background:#ddd;margin:10px;border-radius:10px}
+input{flex:1;padding:10px;font-size:16px;border-radius:5px;border:1px solid #aaa;}
+button{padding:10px;font-size:16px;background:#4CAF50;color:#fff;border:0;border-radius:5px;cursor:pointer;}
+.dark body{background:#121212;color:#fff}
+.dark #chat{background:#1e1e1e;border:1px solid #333}
+.dark .user{background:#2e7d32}
+.dark .bot{background:#b71c1c}
+.dark #bar{background:#333}
+.dark input{background:#222;color:#fff;border:1px solid #555;}
+.dark-btn{position:fixed;top:10px;right:10px;z-index:1000;padding:5px 10px;border-radius:5px;background:#4CAF50;color:#fff;border:0;cursor:pointer;}
